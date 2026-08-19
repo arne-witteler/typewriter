@@ -4,7 +4,7 @@ Eine stylische und moderne "Willkommen"-Komponente für deine Landingpage. Der T
 
 ## 📸 Vorschau
 
-![Typewriter Effekt Demo](typewriter.gif)
+![Typewriter Effekt Demo](typewriter.webp)
 
 ---
 
